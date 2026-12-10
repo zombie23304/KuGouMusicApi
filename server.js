@@ -19,6 +19,7 @@
  * @requires ./util/request
  * @requires ./util/apicache
  */
+process.env.platform = 'lite';
 
 const fs = require('node:fs');
 const path = require('node:path');
